@@ -1,57 +1,56 @@
 import React from "react";
+import { useLanguage } from "../context/languageContext";
 
 function WhyUs() {
+  const { t } = useLanguage();
+
   return (
     <div>
       <div className="why-choose-section">
         <div className="container">
           <div className="row justify-content-between">
             <div className="col-lg-6">
-              <h2 className="section-title">Why Choose Us</h2>
-              <p>
-                We believe your home should reflect who you are. That's why we
-                source only the finest furniture and deliver an experience that's
-                as beautiful as the pieces we sell.
-              </p>
+              <h2 className="section-title">{t("whyUsTitle")}</h2>
+              <p>{t("whyUsBody")}</p>
 
               <div className="row my-5">
                 <div className="col-6 col-md-6">
                   <div className="feature">
                     <div className="icon">
-                      <img src="images/truck.svg" alt="Fast shipping" className="img-fluid" />
+                      <img src="images/truck.svg" alt="" width={40} height={40} loading="lazy" className="img-fluid" />
                     </div>
-                    <h3>Fast &amp; Free Shipping</h3>
-                    <p>Free delivery on all orders over $100. Most items arrive within 3–5 business days.</p>
+                    <h3>{t("whyUsShipping")}</h3>
+                    <p>{t("whyUsShippingBody")}</p>
                   </div>
                 </div>
 
                 <div className="col-6 col-md-6">
                   <div className="feature">
                     <div className="icon">
-                      <img src="images/bag.svg" alt="Easy shopping" className="img-fluid" />
+                      <img src="images/bag.svg" alt="" width={40} height={40} loading="lazy" className="img-fluid" />
                     </div>
-                    <h3>Easy to Shop</h3>
-                    <p>Browse by category, filter by price, and find exactly what you need in seconds.</p>
+                    <h3>{t("whyUsFit")}</h3>
+                    <p>{t("whyUsFitBody")}</p>
                   </div>
                 </div>
 
                 <div className="col-6 col-md-6">
                   <div className="feature">
                     <div className="icon">
-                      <img src="images/support.svg" alt="24/7 support" className="img-fluid" />
+                      <img src="images/support.svg" alt="" width={40} height={40} loading="lazy" className="img-fluid" />
                     </div>
-                    <h3>24/7 Support</h3>
-                    <p>Our team is available around the clock to answer questions and resolve issues.</p>
+                    <h3>{t("whyUsOpacity")}</h3>
+                    <p>{t("whyUsOpacityBody")}</p>
                   </div>
                 </div>
 
                 <div className="col-6 col-md-6">
                   <div className="feature">
                     <div className="icon">
-                      <img src="images/return.svg" alt="Easy returns" className="img-fluid" />
+                      <img src="images/return.svg" alt="" width={40} height={40} loading="lazy" className="img-fluid" />
                     </div>
-                    <h3>Hassle-Free Returns</h3>
-                    <p>Not happy? Return any item within 30 days for a full refund, no questions asked.</p>
+                    <h3>{t("whyUsReturns")}</h3>
+                    <p>{t("whyUsReturnsBody")}</p>
                   </div>
                 </div>
               </div>
@@ -60,8 +59,11 @@ function WhyUs() {
             <div className="col-lg-5">
               <div className="img-wrap">
                 <img
-                  src="images/why-choose-us-img.jpg"
-                  alt="Image"
+                  src="images/fabric-detail.svg"
+                  alt=""
+                  width={800}
+                  height={1000}
+                  loading="lazy"
                   className="img-fluid"
                 />
               </div>

@@ -5,26 +5,47 @@ import ExporeProducts from "./Sections/ExporeProducts";
 import Hero from "../../components/Hero";
 import WeHelp from "./Sections/WeHelp";
 import PopularProducts from "./Sections/PopularProducts";
+import StatementBar from "./Sections/StatementBar";
+import ShopByCategory from "./Sections/ShopByCategory";
+import SizingStrip from "./Sections/SizingStrip";
 import useSEO from "../../hooks/useSEO";
+import { useLanguage } from "../../context/languageContext";
+
+const Divider = () => (
+  <div className="section-divider" aria-hidden="true">
+    <span>&#9770;</span>
+  </div>
+);
 
 const Home = () => {
+  const { t } = useLanguage();
   useSEO({
     title: "Home",
-    description: "ArtBS — Modern furniture and interior design pieces crafted to transform your living space. Shop now for free delivery.",
-    keywords: "furniture, interior design, modern furniture, home decor, sofas, chairs",
+    description: "NOUR — modest abayas, workwear, and coordinated hijab sets in premium, opacity-tested fabrics. Delivered across Morocco.",
+    keywords: "abayas, modest fashion, hijab sets, modest workwear, Morocco, modest clothing",
   });
   return (
     <>
       <Hero
-        title="This is where we make art comes to life"
-        description="Discover our curated collection of modern furniture and interior design pieces crafted to transform your living space."
-        buttonText="Shop Now"
+        title={t("heroHeadline")}
+        description={t("heroSubhead")}
+        buttonText={t("heroCta")}
+        buttonLink="/shop"
+        image="images/hero-nour.svg"
+        imageAlt={t("heroHeadline")}
       />
-      <ExporeProducts />
-      <WhyUs />
+      <StatementBar />
+      <ShopByCategory />
+      <Divider />
       <WeHelp />
+      <Divider />
+      <WhyUs />
+      <Divider />
+      <ExporeProducts />
       <PopularProducts />
+      <Divider />
       <Testimonials />
+      <SizingStrip />
     </>
   );
 };

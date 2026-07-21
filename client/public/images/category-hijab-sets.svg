@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t">
+  <title id="t">Placeholder — Hijab Sets category tile</title>
+  <rect width="800" height="1000" fill="#F5F1EA"/>
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#9A5540" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="400" cy="430" r="140" fill="none" stroke="#9A5540" stroke-width="2" opacity="0.6"/>
+  <path d="M400 430 L400 720" stroke="#9A5540" stroke-width="2" opacity="0.6"/>
+</svg>

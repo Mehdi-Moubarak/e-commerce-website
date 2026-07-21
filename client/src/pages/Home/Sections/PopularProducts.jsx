@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from "react";
 import PopularProductCard from "../../../components/PopularProductCard";
 import { axios, STORAGE_URL } from "../../../api";
+import { useLanguage } from "../../../context/languageContext";
 
 function PopularProducts() {
+  const { t } = useLanguage();
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
@@ -26,6 +28,7 @@ function PopularProducts() {
   return (
     <div className="popular-product">
       <div className="container">
+        <h2 className="section-title text-center mb-5">{t("newArrivalsTitle")}</h2>
         <div className="row">
           {displayProducts.map((product) => (
             <PopularProductCard product={product} key={product.id} />
