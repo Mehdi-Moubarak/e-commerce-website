@@ -1,43 +1,30 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
+import { useLanguage } from "../../../context/languageContext";
 
 function WeHelp() {
+  const { t } = useLanguage();
+
   return (
     <div className="we-help-section">
       <div className="container">
-        <div className="row justify-content-between">
+        <div className="row justify-content-between align-items-center">
           <div className="col-lg-7 mb-5 mb-lg-0">
-            <div className="imgs-grid">
-              <div className="grid grid-1">
-                <img src="images/img-grid-1.jpg" alt="Untree.co" />
-              </div>
-              <div className="grid grid-2">
-                <img src="images/img-grid-2.jpg" alt="Untree.co" />
-              </div>
-              <div className="grid grid-3">
-                <img src="images/img-grid-3.jpg" alt="Untree.co" />
-              </div>
-            </div>
+            <img
+              src="images/spotlight-abaya-edit.svg"
+              alt={t("spotlightTitle")}
+              width={960}
+              height={1200}
+              loading="lazy"
+              className="img-fluid"
+            />
           </div>
           <div className="col-lg-5 ps-lg-5">
-            <h2 className="section-title mb-4">
-              We Help You Create Your Perfect Living Space
-            </h2>
-            <p>
-              From concept to delivery, we guide you through every step of
-              furnishing your home. Our curated collections blend timeless
-              craftsmanship with contemporary design so every room tells your story.
-            </p>
-
-            <ul className="list-unstyled custom-list my-4">
-              <li>Hand-picked pieces from trusted artisan makers</li>
-              <li>Free design consultation with every purchase</li>
-              <li>White-glove delivery and professional assembly</li>
-              <li>30-day hassle-free returns on all items</li>
-            </ul>
+            <h2 className="section-title mb-4">{t("spotlightTitle")}</h2>
+            <p>{t("spotlightBody")}</p>
             <p>
               <NavLink to="/shop" className="btn">
-                Explore
+                {t("spotlightCta")}
               </NavLink>
             </p>
           </div>

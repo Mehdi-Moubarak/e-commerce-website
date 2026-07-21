@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">Placeholder — draped abaya silhouette on ecru ground</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F1EA"/>
+      <stop offset="100%" stop-color="#E4DCC0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="1200" fill="url(#bg)"/>
+  <path d="M480 260 C 380 260 340 420 340 560 C 340 760 300 940 260 1080 L 660 1080 C 620 940 580 760 580 560 C 580 420 580 260 480 260 Z"
+        fill="none" stroke="#B5654A" stroke-width="2" opacity="0.55"/>
+  <path d="M480 260 C 420 300 400 420 400 560 C 400 760 370 940 340 1080"
+        fill="none" stroke="#6B6F4C" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="480" cy="190" r="60" fill="none" stroke="#B5654A" stroke-width="2" opacity="0.55"/>
+  <path d="M120 1160 H 840" stroke="#201D1B" stroke-width="1" opacity="0.15"/>
+</svg>

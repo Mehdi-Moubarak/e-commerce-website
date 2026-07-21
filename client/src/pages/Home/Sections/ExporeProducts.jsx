@@ -2,8 +2,10 @@ import React, { useEffect, useState } from "react";
 import ProductCard from "../../../components/ProductCard";
 import { NavLink } from "react-router-dom";
 import { axios, STORAGE_URL } from "../../../api";
+import { useLanguage } from "../../../context/languageContext";
 
 function ExporeProducts() {
+  const { t } = useLanguage();
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
@@ -31,17 +33,11 @@ function ExporeProducts() {
       <div className="container">
         <div className="row">
           <div className="col-md-12 col-lg-3 mb-5 mb-lg-0">
-            <h2 className="mb-4 section-title">
-              Crafted with excellent material.
-            </h2>
-            <p className="mb-4">
-              Every piece in our collection is selected for quality, durability,
-              and design. From statement sofas to accent chairs — find something
-              you'll love for years.
-            </p>
+            <h2 className="mb-4 section-title">{t("exploreTitle")}</h2>
+            <p className="mb-4">{t("exploreBody")}</p>
             <p>
               <NavLink to="/shop" className="btn">
-                Explore
+                {t("exploreCta")}
               </NavLink>
             </p>
           </div>

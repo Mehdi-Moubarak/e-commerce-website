@@ -1,27 +1,20 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
+import { useLanguage } from "../../context/languageContext";
 
 function Footer() {
+  const { t } = useLanguage();
   return (
     <footer className="footer-section">
       <div className="container relative">
-        <div className="sofa-img">
-          <img src="images/sofa.png" alt="sofa" className="img-fluid"></img>
-        </div>
-
         <div className="row g-5 mb-5">
           <div className="col-lg-4">
             <div className="mb-4 footer-logo-wrap">
               <NavLink to="/" className="footer-logo">
-                <span>ArtBS.</span>
+                <span>NOUR</span>
               </NavLink>
             </div>
-            <q className="mb-4">
-              Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
-              quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
-              vulputate velit imperdiet dolor tempor tristique. Pellentesque
-              habitant
-            </q>
+            <q className="mb-4">{t("footerQuote")}</q>
 
             <ul className="list-unstyled custom-social">
               <li>
@@ -52,16 +45,16 @@ function Footer() {
               <div className="col-6 col-sm-6 col-md-3">
                 <ul className="list-unstyled">
                   <li>
-                    <NavLink to="/about">About us</NavLink>
+                    <NavLink to="/about">{t("footerAbout")}</NavLink>
                   </li>
                   <li>
-                    <NavLink to="/services">Services</NavLink>
+                    <NavLink to="/services">{t("footerServices")}</NavLink>
                   </li>
                   <li>
-                    <NavLink to="/shop">Shop</NavLink>
+                    <NavLink to="/shop">{t("footerShop")}</NavLink>
                   </li>
                   <li>
-                    <NavLink to="/contact">Contact us</NavLink>
+                    <NavLink to="/contact">{t("footerContact")}</NavLink>
                   </li>
                 </ul>
               </div>
@@ -69,10 +62,10 @@ function Footer() {
               <div className="col-6 col-sm-6 col-md-3">
                 <ul className="list-unstyled">
                   <li>
-                    <NavLink to="#">Our team</NavLink>
+                    <NavLink to="#">{t("footerTeam")}</NavLink>
                   </li>
                   <li>
-                    <NavLink to="#">Privacy Policy</NavLink>
+                    <NavLink to="#">{t("footerPrivacy")}</NavLink>
                   </li>
                 </ul>
               </div>
@@ -86,10 +79,10 @@ function Footer() {
             <div className="col-lg-6 text-center text-lg-end">
               <ul className="list-unstyled d-inline-flex ms-auto">
                 <li className="me-4">
-                  <NavLink to="#">Terms &amp; Conditions</NavLink>
+                  <NavLink to="#">{t("footerTerms")}</NavLink>
                 </li>
                 <li>
-                  <NavLink to="#">Privacy Policy</NavLink>
+                  <NavLink to="#">{t("footerPrivacy")}</NavLink>
                 </li>
               </ul>
             </div>

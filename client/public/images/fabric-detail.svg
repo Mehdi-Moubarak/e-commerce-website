@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t2">
+  <title id="t2">Placeholder — macro fabric weave detail</title>
+  <rect width="800" height="1000" fill="#E4DCC0"/>
+  <g stroke="#201D1B" stroke-width="1" opacity="0.12">
+    <path d="M0 60 H800 M0 140 H800 M0 220 H800 M0 300 H800 M0 380 H800 M0 460 H800 M0 540 H800 M0 620 H800 M0 700 H800 M0 780 H800 M0 860 H800 M0 940 H800"/>
+    <path d="M60 0 V1000 M140 0 V1000 M220 0 V1000 M300 0 V1000 M380 0 V1000 M460 0 V1000 M540 0 V1000 M620 0 V1000 M700 0 V1000 M780 0 V1000"/>
+  </g>
+  <circle cx="400" cy="500" r="90" fill="none" stroke="#B5654A" stroke-width="2" opacity="0.5"/>
+</svg>
